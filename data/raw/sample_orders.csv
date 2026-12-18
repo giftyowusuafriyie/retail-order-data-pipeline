@@ -1,0 +1,9 @@
+order_id,order_date,customer_name,category,quantity,unit_price,status
+ORD-1001,2026-10-01, Ama Mensah ,Electronics,2,150.00,Completed
+ORD-1002,2026/10/02,Kwame Boateng,Home & Kitchen,1,45.50,completed
+ORD-1003,2026-10-03,Efua Darko,Office Supplies,-1,20.00,Completed
+ORD-1004,2026-10-04,Kofi Asare,Electronics,3,,Completed
+ORD-1005,not-a-date,Abena Osei,Books,2,12.00,Pending
+ORD-1001,2026-10-01, Ama Mensah ,Electronics,2,150.00,Completed
+ORD-1006,2026-10-05,,Clothing,4,30.00,Cancelled
+ORD-1007,2026-10-06,Yaw Adjei,Groceries,5,8.25,Completed
